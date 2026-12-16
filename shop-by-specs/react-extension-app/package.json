@@ -48,5 +48,10 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^7.1.1",
     "globals": "^17.14.0"
+  },
+  "overrides": {
+    "@babel/cli": {
+      "glob": "^15.0.5"
+    }
   }
 }
